@@ -29,8 +29,8 @@ on:
   pull_request:
     paths:
       - 'golden-base/**'
-  schedule:
-    - cron: '0 0 * * 1'
+  #schedule:
+  #  - cron: '0 0 * * 1'
   workflow_dispatch:
     inputs:
       version:
